@@ -6,3 +6,4 @@ allowBuilds:
 minimumReleaseAgeExclude:
   - '@rocicorp/zero'
   - drizzle-zero@0.20.0
+  - '@rocicorp/lock@2.0.2'
