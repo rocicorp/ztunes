@@ -9,11 +9,11 @@ importers:
   .:
     dependencies:
       '@rocicorp/zero':
-        specifier: 1.13.0-canary.12
-        version: 1.13.0-canary.12(@opentelemetry/core@2.12.0(@opentelemetry/api@1.9.1))
+        specifier: 1.13.0
+        version: 1.13.0(@opentelemetry/core@2.12.0(@opentelemetry/api@1.9.1))
       '@rocicorp/zero-virtual':
         specifier: ^0.4.2
-        version: 0.4.2(@rocicorp/zero@1.13.0-canary.12(@opentelemetry/core@2.12.0(@opentelemetry/api@1.9.1)))(@tanstack/react-virtual@3.13.24(react-dom@19.2.6(react@19.2.6))(react@19.2.6))(@tanstack/virtual-core@3.14.0)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
+        version: 0.4.2(@rocicorp/zero@1.13.0(@opentelemetry/core@2.12.0(@opentelemetry/api@1.9.1)))(@tanstack/react-virtual@3.13.24(react-dom@19.2.6(react@19.2.6))(react@19.2.6))(@tanstack/virtual-core@3.14.0)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
       '@tanstack/react-router':
         specifier: 1.170.41
         version: 1.170.41(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
@@ -83,7 +83,7 @@ importers:
         version: 0.31.10
       drizzle-zero:
         specifier: 0.20.0
-        version: 0.20.0(@rocicorp/zero@1.13.0-canary.12(@opentelemetry/core@2.12.0(@opentelemetry/api@1.9.1)))(@types/pg@8.20.0)(drizzle-orm@0.45.2(@opentelemetry/api@1.9.1)(@types/pg@8.20.0)(kysely@0.28.17)(pg@8.20.0)(postgres@3.4.7))(pg@8.20.0)(postgres@3.4.7)(prettier@3.8.3)
+        version: 0.20.0(@rocicorp/zero@1.13.0(@opentelemetry/core@2.12.0(@opentelemetry/api@1.9.1)))(@types/pg@8.20.0)(drizzle-orm@0.45.2(@opentelemetry/api@1.9.1)(@types/pg@8.20.0)(kysely@0.28.17)(pg@8.20.0)(postgres@3.4.7))(pg@8.20.0)(postgres@3.4.7)(prettier@3.8.3)
       prettier:
         specifier: ^3.5.3
         version: 3.8.3
@@ -1905,8 +1905,8 @@ packages:
       react: ^18.0.0 || ^19.0.0
       react-dom: ^18.0.0 || ^19.0.0
 
-  '@rocicorp/zero@1.13.0-canary.12':
-    resolution: {integrity: sha512-8CYdWAhV0626+z5o0cyuHt+Xb8oRMnxj8N3tbnquVfIzDaJXGiyk3PUbdTpAyMuZLM9hzT/d0HbBgROPKwJbPw==}
+  '@rocicorp/zero@1.13.0':
+    resolution: {integrity: sha512-J7B9ej24CUL6lkWsUKg1jLv5SNsf6JGDujzi2QYNM55jnkZ22ztdYcyaWeqzbMvm7Tf2/ml+NC7BEmJw4G/JKg==}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -6032,15 +6032,15 @@ snapshots:
     dependencies:
       node-gyp-build: 4.8.4
 
-  '@rocicorp/zero-virtual@0.4.2(@rocicorp/zero@1.13.0-canary.12(@opentelemetry/core@2.12.0(@opentelemetry/api@1.9.1)))(@tanstack/react-virtual@3.13.24(react-dom@19.2.6(react@19.2.6))(react@19.2.6))(@tanstack/virtual-core@3.14.0)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)':
+  '@rocicorp/zero-virtual@0.4.2(@rocicorp/zero@1.13.0(@opentelemetry/core@2.12.0(@opentelemetry/api@1.9.1)))(@tanstack/react-virtual@3.13.24(react-dom@19.2.6(react@19.2.6))(react@19.2.6))(@tanstack/virtual-core@3.14.0)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)':
     dependencies:
-      '@rocicorp/zero': 1.13.0-canary.12(@opentelemetry/core@2.12.0(@opentelemetry/api@1.9.1))
+      '@rocicorp/zero': 1.13.0(@opentelemetry/core@2.12.0(@opentelemetry/api@1.9.1))
       '@tanstack/react-virtual': 3.13.24(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
       '@tanstack/virtual-core': 3.14.0
       react: 19.2.6
       react-dom: 19.2.6(react@19.2.6)
 
-  '@rocicorp/zero@1.13.0-canary.12(@opentelemetry/core@2.12.0(@opentelemetry/api@1.9.1))':
+  '@rocicorp/zero@1.13.0(@opentelemetry/core@2.12.0(@opentelemetry/api@1.9.1))':
     dependencies:
       '@badrap/valita': 0.5.5
       '@databases/escape-identifier': 1.0.3
@@ -6917,9 +6917,9 @@ snapshots:
       pg: 8.20.0
       postgres: 3.4.7
 
-  drizzle-zero@0.20.0(@rocicorp/zero@1.13.0-canary.12(@opentelemetry/core@2.12.0(@opentelemetry/api@1.9.1)))(@types/pg@8.20.0)(drizzle-orm@0.45.2(@opentelemetry/api@1.9.1)(@types/pg@8.20.0)(kysely@0.28.17)(pg@8.20.0)(postgres@3.4.7))(pg@8.20.0)(postgres@3.4.7)(prettier@3.8.3):
+  drizzle-zero@0.20.0(@rocicorp/zero@1.13.0(@opentelemetry/core@2.12.0(@opentelemetry/api@1.9.1)))(@types/pg@8.20.0)(drizzle-orm@0.45.2(@opentelemetry/api@1.9.1)(@types/pg@8.20.0)(kysely@0.28.17)(pg@8.20.0)(postgres@3.4.7))(pg@8.20.0)(postgres@3.4.7)(prettier@3.8.3):
     dependencies:
-      '@rocicorp/zero': 1.13.0-canary.12(@opentelemetry/core@2.12.0(@opentelemetry/api@1.9.1))
+      '@rocicorp/zero': 1.13.0(@opentelemetry/core@2.12.0(@opentelemetry/api@1.9.1))
       camelcase: 9.0.0
       commander: 14.0.3
       drizzle-orm: 0.45.2(@opentelemetry/api@1.9.1)(@types/pg@8.20.0)(kysely@0.28.17)(pg@8.20.0)(postgres@3.4.7)
